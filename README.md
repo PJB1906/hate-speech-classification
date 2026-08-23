@@ -119,7 +119,7 @@ python src/train_bert.py
 
 ---
 
-## 📚 References
+##  References
 
 - **Davidson, T., Warmsley, D., Macy, M., & Weber, I. (2017).** *Automated Hate Speech Detection and the Problem of Offensive Language.* Proceedings of the 11th International AAAI Conference on Web and Social Media (ICWSM).
 - **Sanh, V., Debut, L., Chaumond, J., & Wolf, T. (2019).** *DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter.* arXiv:1910.01108.
