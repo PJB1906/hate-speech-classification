@@ -1,11 +1,37 @@
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# generated report documents - not pushed
-results/*.docx
-results/~$*
-results/~WRL*.tmp
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
 
-# trained model weights - too large for git, regenerate via src/train_bert.py
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+.gemini/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary & document files
+*.docx
+*.tmp
+~$*
+~WRL*.tmp
+
+# Trained model weights & checkpoints (exceeds GitHub 100MB limit; train via src/train_bert.py)
 results/distilbert_model/
 results/bert_checkpoints/
