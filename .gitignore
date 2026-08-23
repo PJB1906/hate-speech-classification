@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# generated report documents - not pushed
+results/*.docx
+results/~$*
+results/~WRL*.tmp
+
+# trained model weights - too large for git, regenerate via src/train_bert.py
+results/distilbert_model/
+results/bert_checkpoints/
