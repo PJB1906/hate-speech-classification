@@ -4,7 +4,7 @@ An NLP text classification study and interactive application that distinguishes 
 
 ---
 
-## 📌 Motivation & Problem Statement
+##  Motivation & Problem Statement
 
 Automated content moderation systems frequently conflate **hate speech** (language targeting protected groups based on race, religion, gender, etc.) with generic **offensive/profane language** (crude language without targeted discriminatory intent). 
 
@@ -16,7 +16,7 @@ This project empirically benchmarks classical ML models against fine-tuned trans
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 The project uses the benchmark **Davidson et al. (2017)** dataset (*"Automated Hate Speech Detection and the Problem of Offensive Language"*), consisting of **24,783** tweets annotated by crowd-sourced workers into three categories:
 
@@ -28,7 +28,7 @@ The project uses the benchmark **Davidson et al. (2017)** dataset (*"Automated H
 
 ---
 
-## 📈 Performance & Results
+##  Performance & Results
 
 Evaluated on an **80/20 stratified test split** (4,957 samples):
 
@@ -46,7 +46,7 @@ Evaluated on an **80/20 stratified test split** (4,957 samples):
 
 ---
 
-## 🖥️ Interactive Web Interface (Streamlit)
+##  Interactive Web Interface (Streamlit)
 
 A minimalist dark-themed Streamlit interface for live text classification and probability breakdown.
 
@@ -63,7 +63,7 @@ The model distinguishes between neutral phrasing and profane language on minimal
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ├── data/
@@ -85,7 +85,7 @@ The model distinguishes between neutral phrasing and profane language on minimal
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Installation
 
