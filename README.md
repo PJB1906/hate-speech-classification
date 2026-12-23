@@ -2,6 +2,8 @@
 
 An NLP text classification study and interactive application that distinguishes between **hate speech**, **offensive language**, and **neutral language** using classical machine learning baselines (TF-IDF + Logistic Regression, Linear SVM) and fine-tuned transformer architectures (**DistilBERT**).
 
+> **Content warning:** the dataset and some examples contain slurs and other offensive language.
+
 ---
 
 ##  Motivation & Problem Statement
@@ -37,6 +39,20 @@ Evaluated on an **80/20 stratified test split** (4,957 samples):
 | **Logistic Regression** (TF-IDF, balanced) | 87.5% | 0.45 | 0.92 | 0.86 | 0.74 |
 | **Linear SVM** (TF-IDF, balanced) | 89.7% | 0.42 | 0.94 | 0.86 | 0.74 |
 | **DistilBERT** (Fine-tuned, 3 epochs) | **91.8%** | **0.45** | **0.95** | **0.90** | **0.77** |
+
+### Hate speech is mostly missed
+
+Overall accuracy is driven by the large offensive class. On the 286 hate-speech tweets in the
+test set, recall (the share actually caught) is:
+
+| Model | Hate speech precision | Hate speech recall |
+| :--- | :---: | :---: |
+| Logistic Regression | 0.36 | 0.58 |
+| Linear SVM | 0.44 | 0.40 |
+| DistilBERT | 0.54 | 0.38 |
+
+The best model by accuracy misses about 62% of hate speech, so none of these is suitable for
+moderation without human review.
 
 ### Confusion Matrices
 
@@ -92,8 +108,8 @@ The model distinguishes between neutral phrasing and profane language on minimal
 Clone the repository and install the dependencies:
 
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/PJB1906/hate-speech-classification.git
+cd hate-speech-classification
 pip install -r requirements.txt
 ```
 
@@ -103,7 +119,7 @@ pip install -r requirements.txt
 streamlit run src/app.py
 ```
 
-*Note: The app expects model weights in `results/distilbert_model/`. If you are training from scratch, run step 3 first.*
+*The app needs model weights in `results/distilbert_model/`. They are not included in this repository, so run step 3 (DistilBERT) first.*
 
 ### 3. Training Models
 
